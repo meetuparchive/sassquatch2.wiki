@@ -11,7 +11,9 @@ Many editors support editorconfig by default, but if yours does not, you can dow
 ```
 
 ```html
-<div class="marginBottom--half" />
+<ul class="specialList specialList--blue">
+    <li class="specialList-item">...</li>
+</ul>
 ```
 
 ### @extend and @mixin
