@@ -1,6 +1,3 @@
-## Contribution guidelines
-
-
 ### Editor config
 - tabs, not spaces
 - use .editorconfig with your editor of choice (links TK)
