@@ -5,6 +5,17 @@
 ### PCV class name convention
 - page TK
 
+```sass
+.base { }
+.parent-child { }
+.base--variant { }
+.parent-child--variant { }
+```
+
+```html
+<div class="marginBottom--half" />
+```
+
 ### @extend and @mixin
 - do/don't list TK
     - cascade mangling
