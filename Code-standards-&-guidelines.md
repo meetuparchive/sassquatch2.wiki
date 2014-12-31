@@ -1,10 +1,8 @@
 ### Editor config
-- tabs, not spaces
-- use .editorconfig with your editor of choice (links TK)
+In Sassquatch2, we use real tabs instead of spaces. To be sure your editor is using the correct settings when working with this repo, you can make use of the `.editorconfig` [file](https://github.com/meetup/sassquatch2/blob/master/.editorconfig) in the root directory. 
+Many editors support editorconfig by default, but if yours does not, you can download a plugin [here](http://editorconfig.org/#download).
 
 ### PCV class name convention
-- page TK
-
 ```sass
 .base { }
 .parent-child { }
