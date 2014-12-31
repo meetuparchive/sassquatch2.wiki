@@ -18,6 +18,8 @@ Many editors support editorconfig by default, but if yours does not, you can dow
 ```
 
 ### @extend and @mixin
+Better guidelines TK, but in the meantime, [Idiomatic Sass](https://github.com/anthonyshort/idiomatic-sass) covers this pretty well.
+
 - do/don't list TK
     - cascade mangling
     - selector garbage
@@ -26,9 +28,9 @@ Many editors support editorconfig by default, but if yours does not, you can dow
     - never extend a non-silent placeholder
 
 ### Documentation
-- hologram doc TK
-    - all new outputting AND silent scss (functions, mixins, etc) must be documented
-    - doc structure
+We generate docs from structured code comments using [hologram](https://github.com/trulia/hologram). Pull requests without new/updated documentation will not be accepted.
+
+Please see [these examples](https://github.com/trulia/hologram#documenting-your-styles-and-components) for more details.
 
 ### Browser Support
 - TK
