@@ -17,9 +17,10 @@ Many editors support editorconfig by default, but if yours does not, you can dow
 </ul>
 ```
 
-__When in doubt, use subject--verb or subject--classification (ie. modifier classes)__
+__When in doubt, use property--value, subject--verb, or subject--classification (ie. modifier classes)__
 
 ```sass
+.property--value { }
 .valign--center { }
 .button--primary { }
 // etc.
