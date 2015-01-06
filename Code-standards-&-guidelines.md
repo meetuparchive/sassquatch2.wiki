@@ -17,6 +17,14 @@ Many editors support editorconfig by default, but if yours does not, you can dow
 </ul>
 ```
 
+__When in doubt, use subject--verb (ie. modifier classes)__
+
+```
+.valign--center { }
+.button--primary { }
+// etc.
+```
+
 ### @extend and @mixin
 Better guidelines TK, but in the meantime, [Idiomatic Sass](https://github.com/anthonyshort/idiomatic-sass) covers this pretty well.
 
