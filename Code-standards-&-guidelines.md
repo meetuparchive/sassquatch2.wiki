@@ -27,7 +27,7 @@ __When in doubt, use subject--verb or subject--classification (ie. modifier clas
 
 __Do/Don't Examples:__
 
-```
+```sass
 .vertical-align { } // DON'T separate words with hyphens when they describe a single concept
 .verticalAlign { }  // DO use camelCase for multi-word concepts
 
