@@ -19,10 +19,20 @@ Many editors support editorconfig by default, but if yours does not, you can dow
 
 __When in doubt, use subject--verb or subject--classification (ie. modifier classes)__
 
-```
+```sass
 .valign--center { }
 .button--primary { }
 // etc.
+```
+
+__Do/Don't Examples:__
+
+```
+.vertical-align { } // DON'T separate words with hyphens when they describe a single concept
+.verticalAlign { }  // DO use camelCase for multi-word concepts
+
+.margin-bottom { } // DON'T use a single hyphen to mark property from value, subject from verb, or base from variant
+.margin--bottom { } // DO use double hyphens for that.
 ```
 
 ### @extend and @mixin
