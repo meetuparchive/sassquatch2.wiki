@@ -52,7 +52,7 @@ Better guidelines TK, but in the meantime, [Idiomatic Sass](https://github.com/a
     - never extend a non-silent placeholder
 
 ### Documentation
-We generate docs from structured code comments using [hologram](https://github.com/trulia/hologram). Pull requests without new/updated documentation will not be accepted.
+We generate docs from structured code comments using [hologram](https://github.com/trulia/hologram). Pull requests should include relevant documentation updates.
 
 Please see [these examples](https://github.com/trulia/hologram#documenting-your-styles-and-components) for more details.
 
