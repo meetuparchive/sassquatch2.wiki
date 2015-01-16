@@ -5,7 +5,7 @@ Many editors support editorconfig by default, but if yours does not, you can dow
 ### PCV class name convention
 In Sassquatch 2, hyphens carry meaning. Single and double hyphens form a grammar used to explicitly describe the meaning of a class. Double dashes (`--`) denote a variant or modification of a base class. Single dashes (`-`) describe a parent-child relationship.
 
-__Avoid location-dependent styles as much as possible__; components should aim to look the same regardless of where they live in the DOM. When ancestry can not be avoided, we show the relationship explicitly with the `parent-child` pattern. 
+__Avoid location-dependent styles as much as possible__; components should aim to look the same regardless of where they live in the DOM. When ancestry can not be avoided, show the relationship of elements explicitly with the `parent-child` single hyphen pattern. 
 
 ```sass
 .base { }
