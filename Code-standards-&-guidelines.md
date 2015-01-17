@@ -22,7 +22,7 @@ __Avoid location-dependent styles as much as possible__; components should aim t
 </ul>
 ```
 
-__When in doubt, use property--value, subject--verb, or subject--classification__
+`property--value` and `noun--verb` are also acceptable uses of the double hyphen:
 
 ```sass
 .property--value { }
