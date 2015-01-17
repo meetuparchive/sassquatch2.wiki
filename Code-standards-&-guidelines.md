@@ -26,7 +26,7 @@ Developers should be able to roughly understand the intention of a class without
 ```html
 <ul class="specialList specialList--blue">
     <li class="specialList-item">...</li>
-    <li class="specialList-item--specialVariant">...</li>
+    <li class="specialList-item specialList-item--specialVariant">...</li>
 </ul>
 ```
 
