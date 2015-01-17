@@ -7,7 +7,7 @@ In Sassquatch 2, hyphens carry meaning. Single and double hyphens form a grammar
 
 __Avoid location-dependent styles as much as possible__; components should aim to look the same regardless of where they live in the DOM. When ancestry can not be avoided, show the relationship of elements explicitly with the `parent-child` single hyphen pattern.
 
-Developers should be able to roughly understand what a class is for without looking it up in documentation.
+Developers should be able to roughly understand the intention of a class without looking it up in documentation.
 
 ```sass
 .base { }
