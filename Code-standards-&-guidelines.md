@@ -15,7 +15,12 @@ Developers should be able to roughly understand the intention of a class without
 .base--variant { }
 .parent-child--variant { }
 .parent--variant-child { }
-.view-head--transparent { } // "head" is a child of "view". This "head" is transparent.
+
+// Deduction through naming convention:
+///
+// We can tell that "head" is a child of "view"
+// the "transparent" variant probably makes the view-head element transparent
+.view-head--transparent { }
 ```
 
 ```html
