@@ -1,0 +1,1 @@
+![stripe, bounds, chunk](https://s3.amazonaws.com/uploads.hipchat.com/73754/570929/Rx1rmFulLcpeMWM/Screen%20Shot%202015-02-11%20at%201.11.47%20PM.png)
