@@ -19,3 +19,6 @@ Bounds are used to manage content width, using a combination of `auto` margins, 
 Rows are used to create horizontal layouts, using a flexbox abstraction. By default, each `row-item` grows to fit, and all items have left padding gutters (except the first item).
 
 ## Chunk
+![chunk example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/chunk.png)
+
+A class of `chunk` adds a `margin-bottom` to any element, or can be used to group a "chunk" of elements (ie. a heading and a paragraph).
