@@ -1,5 +1,7 @@
 ![full layout example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/full_layout.png)
 
+Most layout tasks can be accomplished with `stripe`, `bounds`, `row`, and `chunk` in Sassquatch2.
+
 ## Stripe
 ![stripe example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/stripe.png)
 
