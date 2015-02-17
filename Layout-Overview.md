@@ -1,0 +1,19 @@
+![full layout example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/full_layout.png)
+
+## Stripe
+![stripe example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/stripe.png)
+
+Stripes are full width stripes of color (white by default), without any significant padding or margin. The `stripe` class is usually applied to `<section>` tags.
+
+## Bounds
+![bounds example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/bounds.png)
+
+Bounds are used to manage content width, using a combination of `auto` margins, padding, and a `max-width`.
+
+
+## Row
+![row example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/row.png)
+
+Rows are used to create horizontal layouts, using a flexbox abstraction. By default, each `row-item` grows to fit, and all items have left padding gutters (except the first item).
+
+## Chunk
