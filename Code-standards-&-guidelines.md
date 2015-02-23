@@ -54,8 +54,10 @@ We only use underscores in class names that conditionally apply styles. At the t
 
 ```Sass
 .atLarge_base--variant { "styles only applied to base class in large viewports" }
-.hasJS_display--none { "hides element only in browsers with javascript" }
 .atMedium_gridList--has2 { "use 2 columns in gridList at medium breakpoint" }
+
+.hasJS_display--none { "hides element only in browsers with javascript" }
+.hasJS_display--block { "element will be hidden unless javascript is available" }
 ```
 
 ### @extend and @mixin
