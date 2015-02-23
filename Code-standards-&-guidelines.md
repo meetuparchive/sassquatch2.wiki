@@ -49,6 +49,15 @@ __Do/Don't Examples:__
 .margin--bottom { } // DO use double hyphens for that.
 ```
 
+__Conditional classes (underscores)__
+We only use underscores in class names that conditionally apply styles. At the time of writing, that means javascript-conditional classes and media-conditional classes.
+
+```
+.atLarge_base--variant { ...styles only applied to base class in large viewports... }
+.hasJS_display--none { ...hides element only in browsers with javascript... }
+.atMedium_gridList--has2 { ...use 2 columns in gridList at medium breakpoint... }
+```
+
 ### @extend and @mixin
 Better guidelines TK, but in the meantime, [Idiomatic Sass](https://github.com/anthonyshort/idiomatic-sass) covers this pretty well.
 
