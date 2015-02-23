@@ -52,7 +52,7 @@ __Do/Don't Examples:__
 __Conditional classes (underscores)__
 We only use underscores in class names that conditionally apply styles. At the time of writing, that means javascript-conditional classes and media-conditional classes.
 
-```
+```Sass
 .atLarge_base--variant { ...styles only applied to base class in large viewports... }
 .hasJS_display--none { ...hides element only in browsers with javascript... }
 .atMedium_gridList--has2 { ...use 2 columns in gridList at medium breakpoint... }
