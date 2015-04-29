@@ -16,7 +16,7 @@ Bounds are used to manage content width, using a combination of `auto` margins, 
 ## Row
 ![row example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/row.png)
 
-Rows are used to create horizontal layouts, using a flexbox abstraction. By default, each `row-item` grows to fit, and all items have left padding gutters (except the first item). Think of a row of ducks, not a row in a table; the `row` component is not an arbitrary vertical divider, it's a layout tool for putting elements in a horizontal layout.
+Rows are used to create horizontal layouts using a flexbox abstraction. By default, each `row-item` grows to fit, and all items have left padding gutters (except the first item). Think of a row of ducks, not a row in a table; the `row` component is not an arbitrary vertical divider, it's a layout tool for putting elements in a horizontal layout.
 
 ## Chunk
 ![chunk example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/chunk.png)
