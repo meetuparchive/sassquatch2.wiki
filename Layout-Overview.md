@@ -22,3 +22,12 @@ Rows are used to create horizontal layouts using a flexbox abstraction. By defau
 ![chunk example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/chunk.png)
 
 A class of `chunk` adds a `margin-bottom` to any element, or can be used to group a "chunk" of elements (ie. a heading and a paragraph).
+
+## Stack
+About stacks TK.
+
+### Default stack behavior
+![row example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/stack_default.png)
+
+### Spreading stacks into rows
+![row example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/stack_spread.png)
