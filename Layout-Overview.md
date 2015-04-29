@@ -24,7 +24,7 @@ Rows are used to create horizontal layouts using a flexbox abstraction. By defau
 A class of `chunk` adds a `margin-bottom` to any element, or can be used to group a "chunk" of elements (ie. a heading and a paragraph).
 
 ## Stack
-Stacks provide a way to spread vertically stacked elements into rows at specific breakpoints. By default, all `stack-item` elements in a stack lay out as if they were normal block elements. 
+Stacks provide a way to spread vertically stacked elements into rows at specific breakpoints. By default, all `stack-item` elements in a stack flow as if they were normal block elements, taking 100% of the width of their parent container. 
 
 ### Default stack behavior
 ![row example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/stack_default.png)
