@@ -1,0 +1,1 @@
+![view structure](https://s3.amazonaws.com/uploads.hipchat.com/73754/570929/oB75JoYHJVJrPOR/View%20Structure%20-%20New%20Page.png)
