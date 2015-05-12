@@ -5,5 +5,5 @@ Layout component            |  Wat
 --------------------------- | -------------------------------------------------------------------------
 `stripe`                    | _full bleed_ (edges of viewport) stripes
 `bounds`                    | invisible content margins element (usually placed inside a `stripe`)
-`row`                       | for when you need to put elements in a flexible row (never wraps)
+`row`                       | for elements you want next to each other in a flexible row (never wraps)
 `stack`                     | for stacked elements that you want to spread out at larger screen sizes
