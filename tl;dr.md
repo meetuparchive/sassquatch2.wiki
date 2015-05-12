@@ -1,0 +1,9 @@
+![tl;dr](https://gimmebar-assets.s3.amazonaws.com/4efcbb1bf3601.gif)
+
+
+Layout component            |  Wat
+--------------------------- | -------------------------------------------------------------------------
+`stripe`                    | _full bleed_ (edges of viewport) stripes
+`bounds`                    | invisible content margins element (usually placed inside a `stripe`)
+`row`                       | for when you need to put elements in a flexible row (never wraps)
+`stack`                     | for stacked elements that you want to spread out at larger screen sizes
