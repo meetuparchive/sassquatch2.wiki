@@ -76,4 +76,7 @@ We generate docs from structured code comments using [hologram](https://github.c
 Please see [these examples](https://github.com/trulia/hologram#documenting-your-styles-and-components) for more details.
 
 ### Browser Support
-- TK
+TK
+
+### il8n
+Please use the [i18n mixins](http://meetup.github.io/sassquatch2/sass_utils_%7C_mixins_&_placeholders.html#i18n) when to filter styles to language when appropriate.
