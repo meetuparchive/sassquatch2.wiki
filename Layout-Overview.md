@@ -5,7 +5,7 @@ Most layout tasks can be accomplished with `stripe`, `bounds`, `row`, and `chunk
 ## Stripe
 ![stripe example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/stripe.png)
 
-Stripes are full width stripes of color (white by default), without padding or margin. The `stripe` class is usually applied to `<section>` tags that are direct children of `view-body`.
+Stripes are full width stripes of color (white by default), without significant padding or margin. The `stripe` class is usually applied to `<section>` tags that are direct children of `view-body`.
 
 ## Bounds
 ![bounds example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/bounds.png)
