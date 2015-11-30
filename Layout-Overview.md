@@ -23,12 +23,14 @@ Rows are used to create horizontal layouts using a flexbox abstraction. By defau
 
 A class of `chunk` adds a `margin-bottom` to any element, or can be used to group a "chunk" of elements (ie. a heading and a paragraph).
 
-## Stack
-Stacks provide a way to spread vertically stacked elements into rows at specific breakpoints. By default, all `stack-item` elements in a stack flow as if they were normal block elements, taking 100% of the width of their parent container. 
+## Spreadable
+**The `stack` class name has been changed to `spreadable`**
 
-### Default stack behavior
+Spreadables provide a way to spread vertically stacked elements into rows at specific breakpoints. By default, all `spreadable-item` elements in a spreadable flow as if they were normal block elements, taking 100% of the width of their parent container. 
+
+### Default spreadable behavior
 ![row example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/stack_default.png)
 
-### Spreading stacks into rows
-The `.atBreakpoint_stack--spread` modifier will tell the stack when to spread into a row. In this example, the stack will spread when the viewport is at or larger than the medium breakpoint.
+### Spreading spreadables into rows
+The `.atBreakpoint_spreadable--spread` modifier will tell the stack when to spread into a row. In this example, the spreadable will spread when the viewport is at or larger than the medium breakpoint.
 ![row example](https://raw.githubusercontent.com/meetup/sassquatch2/develop/docs/wiki_img/stack_spread.png)
